@@ -67,3 +67,4 @@ After changing them, delete the data and start again.
 - Only reads finished payments in SEK
 - Shop names must be written the same way every time
 - Connecting a bank replaces the earlier payments
+Testing the pipeline
