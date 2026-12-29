@@ -1,0 +1,106 @@
+:root {
+  --background: #eef3f8;
+  --card: #ffffff;
+  --text: #14253d;
+  --soft-text: #52637a;
+  --line: #d8e1eb;
+  --accent: #0b5cad;
+  --on-accent: #ffffff;
+}
+
+[data-theme="dark"] {
+  --background: #10161f;
+  --card: #1a2330;
+  --text: #edf2f8;
+  --soft-text: #a3b1c2;
+  --line: #2e3a4a;
+  --accent: #7cc4ff;
+  --on-accent: #0c1a29;
+}
+
+[data-theme="forest"] {
+  --background: #e6f0e8;
+  --card: #fbfdfb;
+  --text: #17301f;
+  --soft-text: #4b6553;
+  --line: #cadccf;
+  --accent: #1f6b3a;
+  --on-accent: #ffffff;
+}
+
+[data-theme="sunset"] {
+  --background: #33182f;
+  --card: #46233f;
+  --text: #fff1ea;
+  --soft-text: #e2bcc0;
+  --line: #653a59;
+  --accent: #ffab70;
+  --on-accent: #33182f;
+}
+
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  background: var(--background);
+  color: var(--text);
+  font: 16px/1.5 "Segoe UI", system-ui, sans-serif;
+}
+
+main { max-width: 800px; margin: 0 auto; padding: 32px 20px; }
+
+header { display: flex; flex-wrap: wrap; gap: 12px; justify-content: space-between; align-items: center; }
+
+h1 { font-size: 28px; line-height: 1.2; margin: 0; }
+
+label { color: var(--soft-text); }
+
+select {
+  margin-left: 6px;
+  padding: 8px;
+  font: inherit;
+  color: var(--text);
+  background: var(--card);
+  border: 1px solid var(--line);
+  border-radius: 8px;
+}
+
+.total {
+  margin: 24px 0;
+  padding: 24px;
+  background: var(--accent);
+  color: var(--on-accent);
+  border-radius: 12px;
+}
+
+.total p { margin: 0; }
+.total .big { font-size: 44px; font-weight: 700; line-height: 1.2; }
+
+.card {
+  padding: 8px 20px;
+  background: var(--card);
+  border: 1px solid var(--line);
+  border-radius: 12px;
+  overflow-x: auto;
+}
+
+table { width: 100%; border-collapse: collapse; }
+th, td { padding: 14px 8px; text-align: left; white-space: nowrap; }
+th { color: var(--soft-text); font-weight: 400; }
+td { border-top: 1px solid var(--line); }
+.number { text-align: right; font-variant-numeric: tabular-nums; }
+.name { font-weight: 600; }
+.soft { color: var(--soft-text); }
+
+.button {
+  display: inline-block;
+  padding: 12px 20px;
+  background: var(--accent);
+  color: var(--on-accent);
+  font-weight: 600;
+  text-decoration: none;
+  border-radius: 8px;
+}
+
+.button:hover { opacity: 0.88; }
+:focus-visible { outline: 3px solid var(--accent); outline-offset: 2px; }
