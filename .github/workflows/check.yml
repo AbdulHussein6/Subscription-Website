@@ -1,0 +1,30 @@
+name: Check the app
+
+on:
+  push:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Get the code
+        uses: actions/checkout@v7
+
+      - name: Install Python
+        uses: actions/setup-python@v7
+        with:
+          python-version: "3.13"
+
+      - name: Test the detective
+        run: |
+          pip install pytest==9.2.0
+          python -m pytest tests
+        env:
+          PYTHONPATH: app
+
+      - name: Build the container
+        run: docker build ./app
