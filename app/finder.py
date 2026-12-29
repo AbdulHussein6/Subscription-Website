@@ -2,7 +2,7 @@ def how_often(dates):
     gaps = [(later - earlier).days for earlier, later in zip(dates, dates[1:])]
     if len(gaps) >= 2 and all(6 <= gap <= 8 for gap in gaps):
         return "weekly"
-    if len(gaps) >= 2 and all(40 <= gap <= 33 for gap in gaps):
+    if len(gaps) >= 2 and all(27 <= gap <= 33 for gap in gaps):
         return "monthly"
     if len(gaps) >= 1 and all(350 <= gap <= 380 for gap in gaps):
         return "yearly"
